@@ -9,6 +9,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Math
@@ -24,6 +25,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -40,6 +42,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0088-merge-sorted-array/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -77,6 +80,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0020-valid-parentheses/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
