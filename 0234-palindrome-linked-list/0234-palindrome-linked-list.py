@@ -5,27 +5,27 @@
 #         self.next = next
 class Solution:
     def isPalindrome(self, head: Optional[ListNode]) -> bool:
-        if not head or not head.next:
+         if not head or not head.next:
             return True
-        slow=head
-        fast=head
-        while fast and fast.next:
+         slow=head
+         fast=head
+         while fast and fast.next:
             slow=slow.next
             fast=fast.next.next
        
-        prev=None
-        curr=slow
-        while curr:
+         prev=None
+         curr=slow
+         while curr:
             temp=curr.next
             curr.next=prev
             prev=curr
             curr=temp
 
-        first=head
-        second=prev
-        while second:
+         first=head
+         second=prev
+         while second:
             if first.val!=second.val:
                 return False
             first=first.next
             second=second.next
-        return True
+         return True
