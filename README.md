@@ -32,6 +32,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0014-longest-common-prefix](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0015-3sum/) | Medium |
+| [0049-group-anagrams](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0049-group-anagrams/) | Medium |
 | [0088-merge-sorted-array](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -48,6 +49,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0015-3sum/) | Medium |
+| [0049-group-anagrams](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0049-group-anagrams/) | Medium |
 | [0088-merge-sorted-array](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0088-merge-sorted-array/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Dynamic Programming
@@ -59,6 +61,7 @@
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0020-valid-parentheses/) | Easy |
+| [0049-group-anagrams](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0049-group-anagrams/) | Medium |
 | [0412-fizz-buzz](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0412-fizz-buzz/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -67,6 +70,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0049-group-anagrams/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
