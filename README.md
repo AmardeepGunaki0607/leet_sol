@@ -17,6 +17,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0009-palindrome-number/) | Easy |
+| [0013-roman-to-integer](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0013-roman-to-integer/) | Easy |
 | [0029-divide-two-integers](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0029-divide-two-integers/) | Medium |
 | [0412-fizz-buzz](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0412-fizz-buzz/) | Easy |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
@@ -59,6 +60,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0049-group-anagrams/) | Medium |
@@ -70,6 +72,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0013-roman-to-integer/) | Easy |
 | [0049-group-anagrams](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/0049-group-anagrams/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AmardeepGunaki0607/leet_sol/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Counting Sort
